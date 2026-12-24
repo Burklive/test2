@@ -1,0 +1,2 @@
+#profile-update-interval: 1
+vless://c02abc43-4740-40fd-822e-65074f3130d5@reg-lte-fr-ru-1-ingress.powerhost.pro:443?encryption=none&security=tls&sni=reg-lte-fr-ru-1-ingress.powerhost.pro&fp=firefox&alpn=h2&type=xhttp&mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F32f874645b938298&host=#FR-XHTTP-1
